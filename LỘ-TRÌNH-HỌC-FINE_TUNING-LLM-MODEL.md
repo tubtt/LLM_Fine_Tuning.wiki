@@ -199,11 +199,11 @@ Học từ cơ bản đến nâng cao: Git commands, branching, merge conflict, 
 Tài liệu chính thức, rất chi tiết, có bản tiếng Việt.
 ## ☁️ 6.4. Cloud Platforms: Google Colab, AWS, Paperspace
 ### 📘 Tutorials:
-* Google Colab Guide – chính thức
+* Google Colab Guide – chính thức: https://www.datacamp.com/tutorial/tutorial-google-colab-for-data-scientists, https://[colab.google](https://colab.google/)/
 Hướng dẫn sử dụng GPU miễn phí, chia sẻ notebook, chạy mô hình LLM.
 
-* AWS Machine Learning University
+* AWS Machine Learning University: https://aws.amazon.com/training/learn-about/machine-learning/
 Khóa học miễn phí về ML, NLP, và triển khai mô hình trên AWS.
 
-* Paperspace Gradient – Getting Started
+* Paperspace Gradient – Getting Started: https://blog.paperspace.com/gradient-community-notebook-guide/
 Hướng dẫn sử dụng Jupyter Notebook, GPU, và triển khai mô hình trên cloud.
