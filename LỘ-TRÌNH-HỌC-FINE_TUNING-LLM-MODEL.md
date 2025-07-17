@@ -1,9 +1,28 @@
 Việc fine-tuning một mô hình ngôn ngữ lớn (LLM) là một quá trình phức tạp, đòi hỏi kiến thức đa lĩnh vực. Dưới đây là những chủ đề bạn nên học để có thể thực hiện fine-tuning hiệu quả:
 
 # 🧠 1. Kiến thức nền tảng về Machine Learning & Deep Learning
-* Machine Learning cơ bản: supervised learning, overfitting, regularization.
-* Deep Learning: mạng nơ-ron, backpropagation, activation functions.
-* PyTorch hoặc TensorFlow: hai framework phổ biến để huấn luyện mô hình.
+## * Machine Learning cơ bản: supervised learning, overfitting, regularization.
+### 🎥 Video:
+* Machine Learning Crash Course – Google: khóa học miễn phí, có phần lý thuyết và thực hành với TensorFlow.
+* Machine Learning cơ bản với Python – freeCodeCamp: video dài 3 tiếng, rất phù hợp cho người mới.
+### 📘 Tutorials:
+* Scikit-learn Tutorial – chính thức: thư viện phổ biến để thực hành supervised learning.
+* Kaggle Learn – Intro to Machine Learning: học qua notebook, rất dễ hiểu.
+## * Deep Learning: mạng nơ-ron, backpropagation, activation functions.
+### 🎥 Video:
+* [Deep Learning Fundamentals – TensorFlow & Python (Part 1)](https://www.youtube.com/watch?v=tpCFfeUEGs8) bởi Daniel Bourke 1: hướng dẫn chi tiết cách xây dựng mạng nơ-ron từ đầu.
+* [Deep Learning Tutorial Series – Codebasics](https://www.youtube.com/watch?v=Mubj_fqiAv8): series dành cho người mới, dùng Keras và TensorFlow 2.
+### 📘 Tutorials:
+Neural Networks and Deep Learning – Coursera (Andrew Ng): khóa học nổi tiếng, có phụ đề tiếng Việt.
+The Illustrated Backpropagation – bài viết dễ hiểu
+## * PyTorch hoặc TensorFlow: hai framework phổ biến để huấn luyện mô hình.
+### 🎥 Video:
+* [PyTorch for Deep Learning – Full Course (freeCodeCamp)](https://www.youtube.com/watch?v=V_xro1bcAuA) 3: khóa học 1 tiếng 37 phút, rất thực tế và dễ hiểu.
+* [TensorFlow Tutorial – Code-first Introduction](https://www.youtube.com/watch?v=tpCFfeUEGs8) 1: học TensorFlow qua thực hành trên Google Colab.
+### 📘 Tutorials:
+* Hướng dẫn PyTorch chính thức
+* TensorFlow Tutorials chính thức
+* Zero to Mastery – PyTorch & TensorFlow: có khóa học chuyên sâu (có phí, nhưng chất lượng cao)
 # 📚 2. NLP (Natural Language Processing)
 * Tokenization, stemming, lemmatization.
 * Word embeddings (Word2Vec, GloVe, BERT embeddings).
