@@ -54,10 +54,49 @@ Học về self-attention, encoder-decoder, và ứng dụng thực tế.
 The Illustrated Transformer – Bài viết cực dễ hiểu
 👉 https://jalammar.github.io/illustrated-transformer/
 Giải thích trực quan về kiến trúc Transformer.
-# 🏗️ 3. Hiểu về kiến trúc LLM
+
+# 🏗️ 3. HIỂU VỀ KIẾN TRÚC LLM
 * Transformer: encoder-decoder, self-attention.
 * Các mô hình nổi bật: GPT, BERT, LLaMA, Mistral, Falcon, v.v.
 * Khái niệm như prompt tuning, LoRA (Low-Rank Adaptation), PEFT (Parameter-Efficient Fine-Tuning).
+## 🔧 1. Transformer Architecture: Encoder-Decoder, Self-Attention
+### 🎥 Video & Khóa học:
+* Attention Mechanisms and Transformer Models – Coursera
+👉 [Xem khóa học](https://www.coursera.org/learn/attention-mechanisms-and-transformer-models-course)
+Học về self-attention, multi-head attention, và cách hoạt động của GPT, BERT, LLaMA trong NLP và GenAI 1.
+
+* The Illustrated Transformer – Bài viết trực quan
+👉 https://jalammar.github.io/illustrated-transformer/
+Giải thích dễ hiểu về kiến trúc Transformer, rất phù hợp cho người mới.
+
+* From Transformer to LLM – Harvard Tutorial
+👉 https://scholar.harvard.edu/binxuw/classes/machine-learning-scratch/materials/transformers
+Thực hành xây dựng mô hình attention và GPT từ đầu bằng Jupyter Notebook 2.
+
+## 🤖 2. Các mô hình nổi bật: GPT, BERT, LLaMA, Mistral, Falcon
+### 🎥 Video & Khóa học:
+* LLMs Mastery: Complete Guide to Transformers & Generative AI – Udemy
+👉 [Xem khóa học](https://www.udemy.com/course/llms-mastery-complete-guide-to-transformers-generative-ai/)
+Bao gồm GPT, BERT, T5, LLaMA, Mistral, Falcon, và cách chúng hoạt động trong NLP, QA, Chatbot, v.v. 3.
+
+* Hugging Face Model Hub
+👉 https://huggingface.co/models
+Tìm hiểu và thử nghiệm các mô hình LLM phổ biến như GPT2, BERT, LLaMA, Falcon.
+
+## 🛠️ 3. Kỹ thuật Fine-Tuning: Prompt Tuning, LoRA, PEFT
+### 📘 Tutorials:
+* PEFT Library – Hugging Face
+👉 https://huggingface.co/docs/peft/index
+Hướng dẫn chi tiết cách sử dụng PEFT để fine-tune mô hình hiệu quả.
+
+* LoRA Explained – Sebastian Raschka
+👉 https://sebastianraschka.com/blog/2023/peft.html
+Bài viết giải thích rõ ràng về LoRA và các kỹ thuật fine-tuning tiết kiệm tài nguyên.
+
+* Prompt Engineering Guide
+👉 https://www.promptingguide.ai/
+Học cách thiết kế prompt hiệu quả cho các mô hình LLM.
+
 # 🛠️ 4. Thực hành Fine-Tuning
 * Sử dụng thư viện như:
 * > 🤗 Hugging Face Transformers
