@@ -1,6 +1,6 @@
 Việc fine-tuning một mô hình ngôn ngữ lớn (LLM) là một quá trình phức tạp, đòi hỏi kiến thức đa lĩnh vực. Dưới đây là những chủ đề bạn nên học để có thể thực hiện fine-tuning hiệu quả:
 
-# 🧠 1. Kiến thức nền tảng về Machine Learning & Deep Learning
+# 🧠 1. KIẾN THỨC NỀN TẢNG VỀ MACHINE LEARNING & DEEP LEARNING
 ## 1.1. Machine Learning cơ bản: supervised learning, overfitting, regularization.
 ### 🎥 Video:
 * Machine Learning Crash Course – Google: khóa học miễn phí, có phần lý thuyết và thực hành với TensorFlow. https://developers.google.com/machine-learning/crash-course 
@@ -96,7 +96,7 @@ Bài viết giải thích rõ ràng về LoRA và các kỹ thuật fine-tuning 
 👉 https://www.promptingguide.ai/
 Học cách thiết kế prompt hiệu quả cho các mô hình LLM.
 
-# 🛠️ 4. Thực hành Fine-Tuning
+# 🛠️ 4. THỰC HÀNH FINE-TUNING
 ## 🛠️ 4.1. Video hướng dẫn thực hành Fine-Tuning
 * 🎥 [Fine-Tuning LLM Models – freeCodeCamp (2h37p)](https://www.youtube.com/watch?v=iOdFUJiB0Zc)
 Hướng dẫn chi tiết cách fine-tune LLaMA2, Gemma, Bloom bằng QLoRA và LoRA.
@@ -125,7 +125,7 @@ Dùng TrainerCallback hoặc WandB để theo dõi:
 * Loss, Accuracy, Perplexity
 * GPU usage, thời gian huấn luyện, learning rate
 
-# 🧪 5. Đánh giá và triển khai mô hình
+# 🧪 5. ĐÁNH GIÁ VÀ TRIỂN KHAI MÔ HÌNH
 ## 📊 5.1. Đánh giá mô hình: BLEU, ROUGE, F1-score
 ### 📘 Tutorials:
 * [Evaluating NLP Models – PlainEnglish](https://plainenglish.io/blog/evaluating-nlp-models-a-comprehensive-guide-to-rouge-bleu-meteor-and-bertscore-metrics-d0f1b1)
@@ -166,7 +166,11 @@ Chuyển mô hình sang định dạng ONNX để tăng tốc inference.
 * [Quantization with BitsAndBytes](https://huggingface.co/docs/transformers/training)
 Giảm kích thước mô hình để chạy trên GPU yếu hoặc CPU.
 
-# 📈 6. Kỹ năng bổ trợ
+## 5.4. Tăng phản hồi
+* TRL - Transformer Reinforcement Learning: https://github.com/huggingface/trl. Thư viện các mô hình nền tảng cho post-train
+* Transformer Reinforcement Learning X: https://github.com/CarperAI/trlx. trlX is a distributed training framework designed from the ground up to focus on fine-tuning large language models with reinforcement learning using either a provided reward function or a reward-labeled dataset.
+
+# 📈 6. KỸ NĂNG BỔ TRỢ
 * Linux & Bash: làm việc với môi trường máy chủ.
 * Docker: đóng gói mô hình.
 * Git: quản lý mã nguồn.
