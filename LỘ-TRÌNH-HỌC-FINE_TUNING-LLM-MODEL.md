@@ -9,6 +9,7 @@ Việc fine-tuning một mô hình ngôn ngữ lớn (LLM) là một quá trình
 ### 📘 Tutorials:
 * Scikit-learn Tutorial – chính thức: thư viện phổ biến để thực hành supervised learning.
 * Kaggle Learn – Intro to Machine Learning: học qua notebook, rất dễ hiểu.
+* https://phamdinhkhanh.github.io/: tổng hợp kiến thức về Khoa học dữ liệu
 ## 1.2. Deep Learning: mạng nơ-ron, backpropagation, activation functions.
 ### 🎥 Video:
 * [Deep Learning Fundamentals – TensorFlow & Python (Part 1)](https://www.youtube.com/watch?v=tpCFfeUEGs8) bởi Daniel Bourke 1: hướng dẫn chi tiết cách xây dựng mạng nơ-ron từ đầu.
