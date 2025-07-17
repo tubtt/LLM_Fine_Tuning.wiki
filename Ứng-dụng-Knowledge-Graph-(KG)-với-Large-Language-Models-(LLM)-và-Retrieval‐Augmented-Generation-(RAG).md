@@ -30,11 +30,11 @@ Tutorial hướng dẫn đầy đủ cách khởi tạo pipeline Graph RAG—sem
 Từ trải nghiệm thực tế: Graph-RAG hiệu quả hơn RAG chuẩn khi cần phát hiện các mối liên kết đa-hop giữa tài liệu; KG giúp lấy cả context liên quan chặt chẽ.
 
 # Tham khảo:
-•	[SimGRAG: Leveraging Similar Subgraphs for Knowledge Graphs Driven Retrieval-Augmented Generation](https://huggingface.co/papers/2412.15272) (2024)
-•	[Harnessing Large Language Models for Knowledge Graph Question Answering via Adaptive Multi-Aspect Retrieval-Augmentation](https://huggingface.co/papers/2412.18537) (2024)
-•	[Generating Knowledge Graphs from Large Language Models: A Comparative Study of GPT-4, LLaMA 2, and BERT](https://huggingface.co/papers/2412.07412) (2024)
-•	[Multi-Document Financial Question Answering using LLMs](https://huggingface.co/papers/2411.07264) (2024)
-•	[NoSQL Graph Databases: an overview](https://huggingface.co/papers/2412.18143) (2024)
+* [SimGRAG: Leveraging Similar Subgraphs for Knowledge Graphs Driven Retrieval-Augmented Generation](https://huggingface.co/papers/2412.15272) (2024)
+* [Harnessing Large Language Models for Knowledge Graph Question Answering via Adaptive Multi-Aspect Retrieval-Augmentation](https://huggingface.co/papers/2412.18537) (2024)
+* [Generating Knowledge Graphs from Large Language Models: A Comparative Study of GPT-4, LLaMA 2, and BERT](https://huggingface.co/papers/2412.07412) (2024)
+* [Multi-Document Financial Question Answering using LLMs](https://huggingface.co/papers/2411.07264) (2024)
+* [NoSQL Graph Databases: an overview](https://huggingface.co/papers/2412.18143) (2024)
 
 # 📋 Tóm tắt các phương pháp chính
 <html>
