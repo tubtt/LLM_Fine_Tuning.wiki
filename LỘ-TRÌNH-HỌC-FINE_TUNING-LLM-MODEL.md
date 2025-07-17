@@ -171,7 +171,39 @@ Giảm kích thước mô hình để chạy trên GPU yếu hoặc CPU.
 * Transformer Reinforcement Learning X: https://github.com/CarperAI/trlx. trlX is a distributed training framework designed from the ground up to focus on fine-tuning large language models with reinforcement learning using either a provided reward function or a reward-labeled dataset.
 
 # 📈 6. KỸ NĂNG BỔ TRỢ
-* Linux & Bash: làm việc với môi trường máy chủ.
-* Docker: đóng gói mô hình.
-* Git: quản lý mã nguồn.
-* Cloud platforms: như Google Colab, AWS, hoặc Paperspace.
+## 🖥️ 6.1. Linux & Bash: làm việc với môi trường máy chủ
+### 📘 Tutorials:
+* [Linux Training Academy – Video Courses](https://www.linuxtrainingacademy.com/linux-video-training/)
+Gồm các khóa học như: Linux Essentials, Shell Scripting, Linux Security, và Linux System Administration.
+
+* [14 Free Linux Courses – It's FOSS](https://itsfoss.com/free-linux-training-courses/)
+Tổng hợp các khóa học miễn phí về Linux, Bash, DevOps từ Linux Foundation, Cisco, và edX.
+
+### 🎥 Video:
+* Introduction to Linux – The Linux Foundation on edX
+* Khóa học chính thức, miễn phí, được Linus Torvalds giới thiệu.
+## 📦 6.2. Docker: đóng gói mô hình
+### 🎥 Video:
+* [Complete Docker Course – DevOps Directive (4h44p)](https://www.youtube.com/watch?v=RqTEHSBrYFw)
+Học từ cơ bản đến nâng cao: Dockerfile, Docker Compose, Swarm, tối ưu hóa container.
+
+* [Docker Tutorial for Beginners – TechWorld with Nana (2h46p)](https://www.youtube.com/watch?v=3c-iBn73dDE)
+Hướng dẫn thực hành: cài đặt Docker, chạy container, dùng Dockerfile, volumes, và deploy ứng dụng.
+
+## 🔧 6.3. Git: quản lý mã nguồn
+### 🎥 Video:
+[Learn Git – Full Course for Beginners – freeCodeCamp (3h43p)](https://www.youtube.com/watch?v=zTjRZNkhiEU)
+Học từ cơ bản đến nâng cao: Git commands, branching, merge conflict, GitHub, workflows.
+### 📘 Tutorials:
+* Pro Git Book – miễn phí
+Tài liệu chính thức, rất chi tiết, có bản tiếng Việt.
+## ☁️ 6.4. Cloud Platforms: Google Colab, AWS, Paperspace
+### 📘 Tutorials:
+* Google Colab Guide – chính thức
+Hướng dẫn sử dụng GPU miễn phí, chia sẻ notebook, chạy mô hình LLM.
+
+* AWS Machine Learning University
+Khóa học miễn phí về ML, NLP, và triển khai mô hình trên AWS.
+
+* Paperspace Gradient – Getting Started
+Hướng dẫn sử dụng Jupyter Notebook, GPU, và triển khai mô hình trên cloud.
