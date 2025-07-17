@@ -14,8 +14,8 @@ Việc fine-tuning một mô hình ngôn ngữ lớn (LLM) là một quá trình
 * [Deep Learning Fundamentals – TensorFlow & Python (Part 1)](https://www.youtube.com/watch?v=tpCFfeUEGs8) bởi Daniel Bourke 1: hướng dẫn chi tiết cách xây dựng mạng nơ-ron từ đầu.
 * [Deep Learning Tutorial Series – Codebasics](https://www.youtube.com/watch?v=Mubj_fqiAv8): series dành cho người mới, dùng Keras và TensorFlow 2.
 ### 📘 Tutorials:
-Neural Networks and Deep Learning – Coursera (Andrew Ng): khóa học nổi tiếng, có phụ đề tiếng Việt.
-The Illustrated Backpropagation – bài viết dễ hiểu
+* Neural Networks and Deep Learning – Coursera (Andrew Ng): khóa học nổi tiếng, có phụ đề tiếng Việt.
+* The Illustrated Backpropagation – bài viết dễ hiểu
 ## 1.3. PyTorch hoặc TensorFlow: hai framework phổ biến để huấn luyện mô hình.
 ### 🎥 Video:
 * [PyTorch for Deep Learning – Full Course (freeCodeCamp)](https://www.youtube.com/watch?v=V_xro1bcAuA) 3: khóa học 1 tiếng 37 phút, rất thực tế và dễ hiểu.
