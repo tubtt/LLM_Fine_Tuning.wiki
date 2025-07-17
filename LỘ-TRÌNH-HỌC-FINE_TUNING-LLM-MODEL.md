@@ -25,9 +25,35 @@ The Illustrated Backpropagation – bài viết dễ hiểu
 * TensorFlow Tutorials chính thức
 * Zero to Mastery – PyTorch & TensorFlow: có khóa học chuyên sâu (có phí, nhưng chất lượng cao)
 # 📚 2. NLP (Natural Language Processing)
-* Tokenization, stemming, lemmatization.
-* Word embeddings (Word2Vec, GloVe, BERT embeddings).
-* Attention mechanism và Transformer architecture (rất quan trọng!).
+## 🔤 1. Tokenization, Stemming, Lemmatization
+### 🎥 Video:
+* Tokenization in spaCy – Codebasics
+👉 [Xem trên YouTube (35 phút)](https://www.youtube.com/watch?v=_lR3RjvYvF4)
+Hướng dẫn chi tiết cách token hóa văn bản bằng thư viện spaCy.
+
+* Complete NLP Tutorial – Krish Naik
+👉 [Xem trên Class Central](https://www.classcentral.com/course/youtube-complete-nlp-machine-learning-in-one-shot-271530)
+Bao gồm tokenization, stemming, lemmatization với NLTK.
+
+## 🧠 2. Word Embeddings (Word2Vec, GloVe, BERT)
+### 🎥 Video:
+Word Embeddings Explained – Codebasics
+👉 [Xem trên YouTube (8 phút)](https://www.youtube.com/watch?v=Do8cVbx-HOs)
+Giải thích trực quan về Word2Vec, GloVe, BERT, GPT, ElMo.
+
+Tokenization & Embeddings with BERT – Hands-on
+👉 [Xem trên YouTube (35 phút)](https://www.youtube.com/watch?v=N6bWcBXzHDg)
+Thực hành tạo embeddings bằng mô hình BERT.
+
+## ⚙️ 3. Attention Mechanism & Transformer Architecture
+### 🎥 Video:
+NVIDIA: Fundamentals of NLP and Transformers – Coursera
+👉 [Xem khóa học](https://www.coursera.org/learn/nvidia-fundamentals-of-nlp-and-transformers)
+Học về self-attention, encoder-decoder, và ứng dụng thực tế.
+
+The Illustrated Transformer – Bài viết cực dễ hiểu
+👉 https://jalammar.github.io/illustrated-transformer/
+Giải thích trực quan về kiến trúc Transformer.
 # 🏗️ 3. Hiểu về kiến trúc LLM
 * Transformer: encoder-decoder, self-attention.
 * Các mô hình nổi bật: GPT, BERT, LLaMA, Mistral, Falcon, v.v.
