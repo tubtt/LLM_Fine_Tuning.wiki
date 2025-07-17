@@ -29,11 +29,9 @@ Tutorial hướng dẫn đầy đủ cách khởi tạo pipeline Graph RAG—sem
 “Graph RAG can perform much better than std RAG. … Search results from a graph are more likely to give you a comprehensive view of the entity being searched.” https://www.reddit.com/r/Anthropic/comments/1deyb0b/graph_rag_can_perform_much_better_than_std_rag
 Từ trải nghiệm thực tế: Graph-RAG hiệu quả hơn RAG chuẩn khi cần phát hiện các mối liên kết đa-hop giữa tài liệu; KG giúp lấy cả context liên quan chặt chẽ.
 # 📋 Tóm tắt các phương pháp chính
-
-
+<html>
 <body lang=EN-US style='tab-interval:.5in;word-wrap:break-word'>
 <!--StartFragment-->
-
 
 Phương pháp | Mô tả ngắn gọn
 -- | --
@@ -41,8 +39,6 @@ GNN‑RAG | GNN chọn subgraph, LLM dùng verbal   paths để reasoning
 SimGRAG | Pattern-matching: query → graph   pattern → subgraph retrieval
 Align‑GRAG | Dual-alignment: refine subgraph bằng   filtering & alignment trước khi LLM xử lý
 Walk&Retrieve | Sử dụng random/traversal walks trên   KG để retrieval zero-shot
-
-
 
 <!--EndFragment-->
 </body>
