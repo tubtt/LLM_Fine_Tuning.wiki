@@ -5,6 +5,7 @@ Việc fine-tuning một mô hình ngôn ngữ lớn (LLM) là một quá trình
 ### 🎥 Video:
 * Machine Learning Crash Course – Google: khóa học miễn phí, có phần lý thuyết và thực hành với TensorFlow. https://developers.google.com/machine-learning/crash-course 
 * Machine Learning cơ bản với Python – freeCodeCamp: video dài 3 tiếng, rất phù hợp cho người mới.
+* Machine Learning with Python and Scikit-learn: https://www.youtube.com/watch?v=hDKCxebp88A 
 ### 📘 Tutorials:
 * Scikit-learn Tutorial – chính thức: thư viện phổ biến để thực hành supervised learning.
 * Kaggle Learn – Intro to Machine Learning: học qua notebook, rất dễ hiểu.
