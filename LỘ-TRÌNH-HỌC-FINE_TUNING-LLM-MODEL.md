@@ -24,6 +24,7 @@ The Illustrated Backpropagation – bài viết dễ hiểu
 * Hướng dẫn PyTorch chính thức
 * TensorFlow Tutorials chính thức
 * Zero to Mastery – PyTorch & TensorFlow: có khóa học chuyên sâu (có phí, nhưng chất lượng cao)
+
 # 📚 2. NLP (Natural Language Processing)
 ## 🔤 2.1. Tokenization, Stemming, Lemmatization
 ### 🎥 Video:
@@ -95,13 +96,6 @@ Bài viết giải thích rõ ràng về LoRA và các kỹ thuật fine-tuning 
 Học cách thiết kế prompt hiệu quả cho các mô hình LLM.
 
 # 🛠️ 4. Thực hành Fine-Tuning
-* Sử dụng thư viện như:
-* > Hugging Face Transformers
-* > PEFT (Parameter-Efficient Fine-Tuning)
-* > Accelerate để tối ưu GPU
-* Làm việc với datasets: chuẩn bị, tiền xử lý, phân chia train/test.
-* Theo dõi quá trình huấn luyện: loss, accuracy, perplexity.
-
 ## 🛠️ 4.1. Video hướng dẫn thực hành Fine-Tuning
 * 🎥 [Fine-Tuning LLM Models – freeCodeCamp (2h37p)](https://www.youtube.com/watch?v=iOdFUJiB0Zc)
 Hướng dẫn chi tiết cách fine-tune LLaMA2, Gemma, Bloom bằng QLoRA và LoRA.
@@ -112,7 +106,7 @@ Bao gồm: tokenization, prompt engineering, training loop, đánh giá kết qu
 * 🎥 [Hands-On Hugging Face Tutorial – Dr. Maryam Miradi (15p)](https://www.youtube.com/watch?v=aeiUTRvh6yE)
 Cài đặt Transformers, fine-tune mô hình với dataset IMDB.
 Có phần hướng dẫn về tokenization, sentiment analysis, text generation.
-## 📘 2. Tutorials & Tài liệu chính thức
+## 📘 4.2. Tutorials & Tài liệu chính thức
 * 📚 [Hugging Face Fine-Tuning Guide](https://huggingface.co/docs/transformers/training)
 Hướng dẫn sử dụng Trainer API để fine-tune mô hình như BERT, GPT2.
 Bao gồm: tải dataset, tokenization, training loop, logging loss/accuracy.
@@ -131,9 +125,45 @@ Dùng TrainerCallback hoặc WandB để theo dõi:
 * GPU usage, thời gian huấn luyện, learning rate
 
 # 🧪 5. Đánh giá và triển khai mô hình
-* Đánh giá bằng các chỉ số như BLEU, ROUGE, F1-score.
-* Triển khai mô hình: dùng FastAPI, Gradio, hoặc streamlit.
-* Tối ưu hóa mô hình để chạy trên GPU hoặc CPU.
+## 📊 5.1. Đánh giá mô hình: BLEU, ROUGE, F1-score
+### 📘 Tutorials:
+* [Evaluating NLP Models – PlainEnglish](https://plainenglish.io/blog/evaluating-nlp-models-a-comprehensive-guide-to-rouge-bleu-meteor-and-bertscore-metrics-d0f1b1)
+Hướng dẫn chi tiết cách dùng BLEU, ROUGE, METEOR, BERTScore để đánh giá mô hình NLP 1.
+
+* [Understanding BLEU and ROUGE – GeeksforGeeks](https://www.geeksforgeeks.org/nlp/understanding-bleu-and-rouge-score-for-nlp-evaluation/)
+Giải thích cách tính BLEU và ROUGE bằng thư viện evaluate, sacreBLEU, NLTK 2.
+
+### 🎥 Video:
+* Evaluation Metrics for NLP – Krish Naik
+Giải thích trực quan về precision, recall, F1-score, BLEU, ROUGE.
+## 🚀 5.2. Triển khai mô hình: FastAPI, Gradio, Streamlit
+### 📘 Tutorials:
+* Gradio Quickstart Guide
+Tạo giao diện web đơn giản cho mô hình NLP chỉ với vài dòng code.
+
+* FastAPI for ML Deployment – Full Guide
+Hướng dẫn xây dựng REST API để triển khai mô hình NLP.
+
+* Streamlit for LLM Apps
+Tạo giao diện tương tác cho mô hình sinh văn bản, chatbot, v.v.
+
+### 🎥 Video:
+* Deploy LLM with Gradio – freeCodeCamp
+Hướng dẫn triển khai mô hình GPT2 với Gradio.
+
+* Deploy ML Model with FastAPI – Codebasics
+Tạo API cho mô hình NLP và test bằng Postman.
+
+## ⚙️ 5.3. Tối ưu hóa mô hình để chạy trên GPU hoặc CPU
+### 📘 Tutorials:
+* Hugging Face Accelerate
+Tự động tối ưu mô hình để chạy trên GPU/TPU/CPU mà không cần viết lại code.
+
+* ONNX Runtime for Transformers
+Chuyển mô hình sang định dạng ONNX để tăng tốc inference.
+
+* [Quantization with BitsAndBytes](https://huggingface.co/docs/transformers/training)
+Giảm kích thước mô hình để chạy trên GPU yếu hoặc CPU.
 
 # 📈 6. Kỹ năng bổ trợ
 * Linux & Bash: làm việc với môi trường máy chủ.
