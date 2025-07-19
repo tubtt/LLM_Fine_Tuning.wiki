@@ -43,7 +43,7 @@ Ví dụ minh họa cách RAG hoạt động:
 * **Kết quả**: Hệ thống trả lời đầy đủ và đáng tin cậy, tránh việc "bịa" thông tin hoặc cung cấp câu trả lời không chính xác.
 
 # 3. RAG HOẠT ĐỘNG NHƯ THẾ NÀO?
-<img width="1600" height="800" alt="image" src="https://github.com/user-attachments/assets/5b706cf9-7d4b-4668-a9a2-0f71169155d0" />
+<img width="1600" alt="image" src="https://github.com/user-attachments/assets/5b706cf9-7d4b-4668-a9a2-0f71169155d0" />
 
 ## 3.1 Indexing (bước chuẩn bị)
 
