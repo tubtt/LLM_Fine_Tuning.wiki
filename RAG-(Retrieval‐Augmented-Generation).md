@@ -149,35 +149,34 @@ LLM tạo câu trả lời: Dựa trên prompt mở rộng, LLM sẽ tạo ra m�
     - Tối ưu hóa số lượng và độ dài chunk để phù hợp với context window của LLM.
 - **Công cụ:** LangChain SemanticChunker, custom splitter, HuggingFace tokenizer.
 
-# 5. Ví dụ về cách triển khai RAG
+# 5. VÍ DỤ VỀ CÁCH TRIỂN KHAI RAG
 Dưới đây là một ví dụ đơn giản về cách RAG hoạt động:
 
+## 5.1. Indexing (một lần khi chuẩn bị dữ liệu)
 Python
 
-# 5.1. Indexing (một lần khi chuẩn bị dữ liệu)
-documents = load_documents("./company_docs/")
-chunks = split_into_chunks(documents)
-embeddings = create_embeddings(chunks)
-vector_db.store(embeddings)
+    documents = load_documents("./company_docs/")
+    chunks = split_into_chunks(documents)
+    embeddings = create_embeddings(chunks)
+    vector_db.store(embeddings)
 
-# 5.2. Querying (mỗi khi người dùng hỏi)
-def answer_query(user_question):
+## 5.2. Querying (mỗi khi người dùng hỏi)
+    def answer_query(user_question):
     # Tìm thông tin liên quan
     question_embedding = create_embedding(user_question)
     relevant_docs = vector_db.search(question_embedding, top_k=3)
     
     # Tạo prompt mở rộng
-    context = "
-".join(relevant_docs)
+    context = " ".join(relevant_docs)
     prompt = f"Question: {user_question}
-Context: {context}
-Answer:"
+        Context: {context}
+        Answer:"
     
     # Tạo câu trả lời
     response = llm.generate(prompt)
     
     return response
-# 6. Kết luận
+# 6. KẾT LUẬN
 RAG đánh dấu một bước chuyển đổi quan trọng trong cách thiết kế và triển khai ứng dụng AI, giúp vượt qua hầu hết những hạn chế của các mô hình ngôn ngữ truyền thống.
 
 Với việc kết hợp khả năng tìm kiếm chính xác từ dữ liệu với sức mạnh suy luận của AI, RAG không chỉ đơn giản hóa quá trình phát triển mà còn mở ra nhiều cơ hội cho các ứng dụng thực tế, từ chatbot hỗ trợ đến các hệ thống xử lý dữ liệu phức tạp. 
