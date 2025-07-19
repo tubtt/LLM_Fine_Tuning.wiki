@@ -19,8 +19,14 @@ RAG (Retrieval-Augmented Generation) là một phương pháp kết hợp giữa
 
 Hiểu 1 cách đơn giản RAG là một cách tiếp cận kết hợp giữa hai thành phần:
 
-* **Retrieval (Truy xuất)**: Tìm kiếm thông tin liên quan từ nguồn dữ liệu bên ngoài, như tài liệu, cơ sở dữ liệu hoặc website.
+* **Retrieval (Truy xuất)**: Tìm kiếm thông tin liên quan từ nguồn dữ liệu bên ngoài, như tài liệu, cơ sở dữ liệu, website, vector database, search engine, v.v.
 * **Generation (Sinh nội dung)**: Sử dụng LLM để tạo câu trả lời dựa trên thông tin đã truy xuất.
+
+Quy trình:
+
+1. Người dùng đặt câu hỏi.
+2. Hệ thống tìm kiếm các đoạn văn bản liên quan trong kho dữ liệu (retriever).
+3. Các đoạn này được đưa vào prompt của LLM để sinh ra câu trả lời cuối cùng (generator).
 
 Bạn có thể hình dung RAG giống như một thủ thư thông minh: Khi bạn đặt câu hỏi, thay vì trả lời ngay từ trí nhớ (giống LLM truyền thống), thủ thư sẽ:
 * Tìm kiếm sách liên quan đến câu hỏi của bạn (truy xuất),
@@ -66,18 +72,95 @@ Thông tin tham khảo:
 Prompt mở rộng: Kết hợp câu hỏi với các thông tin trên để gửi đến LLM.
 LLM tạo câu trả lời: Dựa trên prompt mở rộng, LLM sẽ tạo ra một câu trả lời hoàn chỉnh, chính xác và phù hợp với ngữ cảnh của người dùng.
 
-# 4. Ví dụ về cách triển khai RAG
+# 4. CÁC KỸ THUẬT RAG PHỔ BIẾN
+
+## 4.1. **RAG cổ điển (Classic RAG)**
+
+- **Mô tả:** Truy xuất các đoạn văn bản liên quan từ kho dữ liệu, sau đó đưa vào prompt của LLM để sinh câu trả lời.
+- **Áp dụng:**
+    - Hỏi đáp tài liệu nội bộ (FAQ, hướng dẫn sử dụng, tài liệu kỹ thuật).
+    - Trợ lý ảo doanh nghiệp.
+    - Chatbot hỗ trợ khách hàng.
+- **Kỹ thuật:**
+    - Chia nhỏ tài liệu thành các đoạn (chunk).
+    - Tạo embedding cho từng đoạn và lưu vào vector database.
+    - Khi có câu hỏi, chuyển câu hỏi thành embedding, tìm các đoạn liên quan nhất (top-k).
+    - Đưa các đoạn này vào prompt của LLM để sinh câu trả lời.
+- **Công cụ:** Chroma, FAISS, Pinecone, LangChain, HuggingFace.
+
+## 4.2. **RAG đa tài liệu (Multi-Document RAG)**
+
+- **Mô tả:** Truy xuất và tổng hợp thông tin từ nhiều tài liệu khác nhau.
+- **Áp dụng:**
+    - Tìm kiếm pháp lý, tổng hợp hồ sơ bệnh án.
+    - Tổng hợp báo cáo từ nhiều nguồn dữ liệu.
+- **Kỹ thuật:**
+    - Lưu trữ embedding của nhiều tài liệu khác nhau (có thể gắn nhãn nguồn).
+    - Truy xuất các đoạn liên quan từ nhiều tài liệu cùng lúc.
+    - Có thể tổng hợp hoặc phân nhóm kết quả theo nguồn tài liệu.
+- **Công cụ:** Vector DB hỗ trợ metadata (Chroma, Weaviate, Qdrant), LangChain.
+
+## 4.3. **RAG đa phương thức (Multi-modal RAG)**
+
+- **Mô tả:**Truy xuất và kết hợp thông tin từ nhiều loại dữ liệu: văn bản, hình ảnh, âm thanh...
+- **Áp dụng:**
+    - Trợ lý y tế (kết hợp ảnh X-quang và hồ sơ bệnh án).
+    - Tìm kiếm sản phẩm qua hình ảnh và mô tả.
+- **Kỹ thuật:**
+    - Tạo embedding cho nhiều loại dữ liệu (văn bản, hình ảnh, âm thanh) bằng các mô hình khác nhau.
+    - Lưu trữ embedding đa phương thức trong vector DB.
+    - Khi truy vấn, chuyển đổi câu hỏi hoặc dữ liệu đầu vào thành embedding phù hợp để truy xuất các loại dữ liệu khác nhau.
+    - Kết hợp kết quả từ nhiều loại dữ liệu đưa vào LLM.
+- **Công cụ:** CLIP, BLIP, Weaviate, Milvus, LangChain.
+
+## 4.4. **Conversational RAG**
+
+- **Mô tả:** Lưu giữ lịch sử hội thoại, truy xuất thông tin dựa trên toàn bộ ngữ cảnh cuộc trò chuyện.
+- **Áp dụng:**
+    - Chatbot thông minh, trợ lý cá nhân.
+    - Hỗ trợ khách hàng đa lượt hội thoại.
+- **Kỹ thuật:**
+    - Lưu giữ lịch sử hội thoại (context window).
+    - Khi truy vấn, kết hợp câu hỏi mới với lịch sử hội thoại để truy xuất thông tin phù hợp.
+    - Đưa context và lịch sử hội thoại vào prompt của LLM.
+- **Công cụ:** LangChain Memory, ConversationBuffer, vector DB.
+
+## 4.5. **Hybrid RAG (Kết hợp nhiều retriever)**
+
+- **Mô tả:**Kết hợp nhiều phương pháp truy xuất (semantic search, keyword search, rule-based...) để tăng độ chính xác.
+- **Áp dụng:**
+    - Tìm kiếm kỹ thuật số trong doanh nghiệp lớn.
+    - Hệ thống hỏi đáp chuyên sâu (y tế, pháp lý).
+- **Kỹ thuật:**
+    - Sử dụng nhiều phương pháp truy xuất song song: semantic search (embedding), keyword search (BM25), rule-based...
+    - Tổng hợp hoặc chọn lọc kết quả từ các retriever khác nhau.
+    - Đưa các đoạn liên quan nhất vào LLM.
+- **Công cụ:** LangChain MultiRetriever, ElasticSearch, FAISS, BM25.
+
+## 4.6. **RAG với chunking động (Dynamic Chunking RAG)**
+
+- **Mô tả:**Chia nhỏ tài liệu theo ngữ nghĩa hoặc cấu trúc động, tối ưu hóa context đưa vào LLM.
+- **Áp dụng:**
+    - Xử lý tài liệu dài, báo cáo kỹ thuật, sách.
+    - Hệ thống hỏi đáp chuyên ngành.
+- **Kỹ thuật:**
+    - Chia nhỏ tài liệu dựa trên ngữ nghĩa, cấu trúc, hoặc độ dài động (không cố định).
+    - Có thể dùng semantic chunking, sliding window, hoặc adaptive chunking.
+    - Tối ưu hóa số lượng và độ dài chunk để phù hợp với context window của LLM.
+- **Công cụ:** LangChain SemanticChunker, custom splitter, HuggingFace tokenizer.
+
+# 5. Ví dụ về cách triển khai RAG
 Dưới đây là một ví dụ đơn giản về cách RAG hoạt động:
 
 Python
 
-# 1. Indexing (một lần khi chuẩn bị dữ liệu)
+# 5.1. Indexing (một lần khi chuẩn bị dữ liệu)
 documents = load_documents("./company_docs/")
 chunks = split_into_chunks(documents)
 embeddings = create_embeddings(chunks)
 vector_db.store(embeddings)
 
-# 2. Querying (mỗi khi người dùng hỏi)
+# 5.2. Querying (mỗi khi người dùng hỏi)
 def answer_query(user_question):
     # Tìm thông tin liên quan
     question_embedding = create_embedding(user_question)
@@ -94,7 +177,7 @@ Answer:"
     response = llm.generate(prompt)
     
     return response
-# 5. Kết luận
+# 6. Kết luận
 RAG đánh dấu một bước chuyển đổi quan trọng trong cách thiết kế và triển khai ứng dụng AI, giúp vượt qua hầu hết những hạn chế của các mô hình ngôn ngữ truyền thống.
 
 Với việc kết hợp khả năng tìm kiếm chính xác từ dữ liệu với sức mạnh suy luận của AI, RAG không chỉ đơn giản hóa quá trình phát triển mà còn mở ra nhiều cơ hội cho các ứng dụng thực tế, từ chatbot hỗ trợ đến các hệ thống xử lý dữ liệu phức tạp. 
