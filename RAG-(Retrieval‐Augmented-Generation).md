@@ -2,7 +2,7 @@ RAG (Retrieval-Augmented Generation) đang trở thành một bước tiến qua
 
 Đây không chỉ là một công nghệ mới, mà còn mang tính đột phá khi tách riêng kiến thức và khả năng suy luận, mang đến độ chính xác cao hơn, tính linh hoạt và hiệu quả trong các ứng dụng thực tế.
 
-# 1. Hạn chế của LLM truyền thống
+# 1. HẠN CHẾ CỦA LLM TRUYỀN THỐNG
 Để hiểu lý do cần đến RAG (Retrieval-Augmented Generation), trước tiên chúng ta hãy nhìn vào những giới hạn của LLM (Large Language Model) truyền thống:
 
 1. **Kiến thức bị giới hạn trong thời điểm huấn luyện**: Các LLM truyền thống chỉ chứa đựng kiến thức ở thời gian chúng được huấn luyện. Ví dụ, một chatbot được huấn luyện đến tháng 9/2022 sẽ không biết về những framework hoặc công nghệ ra đời sau đó. Nếu bạn hỏi: "React Router v7 có tính năng gì mới?", chatbot có thể đưa câu trả lời không chính xác hoặc thậm chí "bịa" ra thông tin.
@@ -14,7 +14,7 @@ Chi phí cập nhật kiến thức rất cao: Để cập nhật những kiến
 
 Những hạn chế này đã tạo tiền đề cho sự phát triển của RAG, một giải pháp khắc phục những nhược điểm của LLM truyền thống.
 
-# 2. RAG (Retrieval-Augmented Generation) là gì?
+# 2. RAG (Retrieval-Augmented Generation) LÀ GÌ?
 RAG (Retrieval-Augmented Generation) là một phương pháp kết hợp giữa khả năng truy xuất thông tin từ các nguồn dữ liệu bên ngoài (Retrieval) với sức mạnh tạo nội dung của mô hình ngôn ngữ lớn (LLM - Large Language Model)
 
 Hiểu 1 cách đơn giản RAG là một cách tiếp cận kết hợp giữa hai thành phần:
@@ -42,8 +42,8 @@ Ví dụ minh họa cách RAG hoạt động:
 > * **Tạo nội dung**: LLM dùng thông tin này để tạo câu trả lời chính xác dựa trên dữ liệu.
 * **Kết quả**: Hệ thống trả lời đầy đủ và đáng tin cậy, tránh việc "bịa" thông tin hoặc cung cấp câu trả lời không chính xác.
 
-# 3. RAG hoạt động như thế nào?
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/5b706cf9-7d4b-4668-a9a2-0f71169155d0" />
+# 3. RAG HOẠT ĐỘNG NHƯ THẾ NÀO?
+<img width="1600" height="800" alt="image" src="https://github.com/user-attachments/assets/5b706cf9-7d4b-4668-a9a2-0f71169155d0" />
 
 ## 3.1 Indexing (bước chuẩn bị)
 
