@@ -63,6 +63,7 @@ Nếu bạn tìm "cách xử lý lỗi React", hệ thống có thể trả về
 * **Tìm kiếm ngữ nghĩa**: Hệ thống so sánh vector của câu hỏi với các vector trong cơ sở dữ liệu để tìm ra những nội dung có ý nghĩa tương tự nhất.
 Ví dụ: Khi người dùng hỏi "Làm thế nào để xử lý concurrent requests?", hệ thống sẽ tìm các đoạn văn bản liên quan đến các khái niệm như "xử lý đồng thời", "parallel processing", hoặc "async handling", thay vì chỉ tìm các từ khóa chính xác.
 * **Tạo prompt mở rộng**: Kết hợp câu hỏi của người dùng với các thông tin đã tìm được để tạo một prompt hoàn chỉnh, giúp LLM trả lời chính xác hơn.
+
 Ví dụ prompt:
 Câu hỏi: "Làm thế nào để xử lý concurrent requests trong Node.js?"
 Thông tin tham khảo:
