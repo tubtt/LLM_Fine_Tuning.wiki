@@ -15,7 +15,7 @@ Chi phí cập nhật kiến thức rất cao: Để cập nhật những kiến
 Những hạn chế này đã tạo tiền đề cho sự phát triển của RAG, một giải pháp khắc phục những nhược điểm của LLM truyền thống.
 
 # 2. RAG (Retrieval-Augmented Generation) LÀ GÌ?
-<img width="1384" alt="image" src="https://github.com/user-attachments/assets/ade93fff-ee28-400e-beaa-2c52c6dbc861" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/ade93fff-ee28-400e-beaa-2c52c6dbc861" />
 
 RAG (Retrieval-Augmented Generation) là một phương pháp kết hợp giữa khả năng truy xuất thông tin từ các nguồn dữ liệu bên ngoài (Retrieval) với sức mạnh tạo nội dung của mô hình ngôn ngữ lớn (LLM - Large Language Model)
 
