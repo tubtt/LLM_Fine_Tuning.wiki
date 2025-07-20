@@ -256,3 +256,5 @@ As I’ve delved deep into the world of RAG optimization, I’ve gained some val
 * **Stay Curious**: The field of RAG is evolving rapidly. I’ve learned to allocate time regularly to stay updated with the latest research and techniques.
 * **Balance Performance and Practicality**: While it’s exciting to push for maximum performance, I’ve learned to balance this with practical considerations like computational resources and deployment complexity.
 * **Respect the Ethical Implications**: Working on RAG has reinforced for me the importance of considering the broader impacts of AI technology. I’ve learned to make ethical considerations a core part of my development process, not an afterthought.
+
+Nguồn: https://medium.com/@bijit211987/strategies-for-optimal-performance-of-rag-6faa1b79cd45
