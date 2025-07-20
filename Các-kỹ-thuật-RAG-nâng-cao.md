@@ -1,4 +1,4 @@
-# Hạn chế của kĩ thuật RAG cơ bản
+# HẠN CHẾ CỦA KỸ THUẬT RAG CƠ BẢN
 RAG là một phương pháp nhằm cải thiện kết quả của các LLM bằng cách tận dụng thêm các nguồn dữ liệu tham khảo bên ngoài. Quy trình này bao gồm ba thành phần chính: hệ thống truy xuất, cơ sở dữ liệu chứa thông tin tham khảo và thành phần tạo sinh - LLM.
 
 <img width="1200" alt="image" src="https://github.com/user-attachments/assets/c7f1eff4-0e0b-4eb2-a053-a92220a81d71" />
