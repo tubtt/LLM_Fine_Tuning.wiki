@@ -13,3 +13,5 @@ https://drjulija.github.io/posts/rag/
 
 Tham khảo: https://www.vectara.com/blog/a-reference-architecture-for-grounded-generation
 https://www.vectara.com/retrieval-augmented-generation-everything-you-need-to-know
+
+Tutorial: RAG From Scratch: Conversational RAG Without LangChain or LlamaIndex: https://www.youtube.com/watch?v=8sSHg1034r0
