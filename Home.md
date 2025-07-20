@@ -15,8 +15,8 @@ Trang này bao gồm các bài sau:
 * Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks, https://arxiv.org/abs/2005.11401.
 * Retrieval-Augmented Generation for Large Language Models: A Survey, https://arxiv.org/abs/2312.10997.
 * Retrieval-Augmented Generation (RAG): From Theory to LangChain Implementation, https://towardsdatascience.com/retrieval-augmented-generation-rag-from-theory-to-langchain-implementation-4e9bd5f6a4f2.
-* [https://[medium.com](https://medium.com/@sarthakpattanaik_4094/implementing-rag-with-hnsw-via-faiss-3ec63a96d0cc)/@sarthakpattanaik_4094/implementing-rag-with-hnsw-via-faiss-3ec63a96d0cc](https://[medium.com](https://medium.com/@sarthakpattanaik_4094/implementing-rag-with-hnsw-via-faiss-3ec63a96d0cc)/@sarthakpattanaik_4094/implementing-rag-with-hnsw-via-faiss-3ec63a96d0cc)
-* [building-a-contract-advisory-rag-for-a-legal-expert-llm-app](https://[medium.com](https://medium.com/@lillianassefa/building-a-contract-advisory-rag-for-a-legal-expert-llm-app-46cb8831a4e2)/@lillianassefa/building-a-contract-advisory-rag-for-a-legal-expert-llm-app-46cb8831a4e2)
+* Implementing-rag-with-hnsw-via-faiss: https://medium.com/@sarthakpattanaik_4094/implementing-rag-with-hnsw-via-faiss-3ec63a96d0cc
+* building-a-contract-advisory-rag-for-a-legal-expert-llm-app: https://medium.com/@lillianassefa/building-a-contract-advisory-rag-for-a-legal-expert-llm-app-46cb8831a4e2
 
 # KNOWLEDGE GRAPH
 * [Các kỹ thuật ưng dụng Knowledge Graph (KG) với LLM và RAG](https://github.com/tubtt/LLM_Fine_Tuning/wiki/%E1%BB%A8ng-d%E1%BB%A5ng-Knowledge-Graph-(KG)-v%E1%BB%9Bi-Large-Language-Models-(LLM)-v%C3%A0-Retrieval%E2%80%90Augmented-Generation-(RAG))
