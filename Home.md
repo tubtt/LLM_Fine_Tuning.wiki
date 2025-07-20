@@ -17,6 +17,7 @@ Trang này bao gồm các bài sau:
 * Retrieval-Augmented Generation (RAG): From Theory to LangChain Implementation, https://towardsdatascience.com/retrieval-augmented-generation-rag-from-theory-to-langchain-implementation-4e9bd5f6a4f2.
 * Implementing-rag-with-hnsw-via-faiss: https://medium.com/@sarthakpattanaik_4094/implementing-rag-with-hnsw-via-faiss-3ec63a96d0cc
 * building-a-contract-advisory-rag-for-a-legal-expert-llm-app: https://medium.com/@lillianassefa/building-a-contract-advisory-rag-for-a-legal-expert-llm-app-46cb8831a4e2
+* building-multi-do-rag-and-packaging-using-streamlit: https://medium.com/@himanshuit3036/day-4-building-multi-do-rag-and-packaging-using-streamlit-ea3a4f37ba38
 
 # KNOWLEDGE GRAPH
 * [Các kỹ thuật ưng dụng Knowledge Graph (KG) với LLM và RAG](https://github.com/tubtt/LLM_Fine_Tuning/wiki/%E1%BB%A8ng-d%E1%BB%A5ng-Knowledge-Graph-(KG)-v%E1%BB%9Bi-Large-Language-Models-(LLM)-v%C3%A0-Retrieval%E2%80%90Augmented-Generation-(RAG))
