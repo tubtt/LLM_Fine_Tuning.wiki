@@ -133,8 +133,7 @@ Demo sử dụng LlamaIndex để hiện thực hóa kỹ thuật Recursive Retr
     api_version = ""
 
     # Initialize
-    llm = AzureOpenAI(model="gpt-35-turbo", deployment_name="", api_key=api_key, 
-azure_endpoint=azure_endpoint, api_version=api_version,)
+    llm = AzureOpenAI(model="gpt-35-turbo", deployment_name="", api_key=api_key, azure_endpoint=azure_endpoint, api_version=api_version,)
 
     embed_model = AzureOpenAIEmbedding(model="text-embedding-ada-002", deployment_name="", api_key=api_key, azure_endpoint=azure_endpoint, api_version=api_version,)
 
