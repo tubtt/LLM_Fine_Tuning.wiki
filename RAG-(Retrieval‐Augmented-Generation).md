@@ -43,7 +43,10 @@ Ví dụ minh họa cách RAG hoạt động:
 * **Kết quả**: Hệ thống trả lời đầy đủ và đáng tin cậy, tránh việc "bịa" thông tin hoặc cung cấp câu trả lời không chính xác.
 
 # 3. RAG HOẠT ĐỘNG NHƯ THẾ NÀO?
-<img width="1600" alt="image" src="https://github.com/user-attachments/assets/5b706cf9-7d4b-4668-a9a2-0f71169155d0" />
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/5b706cf9-7d4b-4668-a9a2-0f71169155d0" />
+
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/c3f8adf2-960f-4c9d-97c2-5c96ed438820" />
+
 
 ## 3.1 Indexing (bước chuẩn bị)
 
@@ -61,6 +64,7 @@ Nếu bạn tìm "cách xử lý lỗi React", hệ thống có thể trả về
 ## 3.2 Quá trình truy vấn (thời điểm người dùng hỏi)
 * **Chuyển câu hỏi thành vector**: Câu hỏi của người dùng được chuyển thành một vector số, tương tự như cách xử lý tài liệu trước đó.
 * **Tìm kiếm ngữ nghĩa**: Hệ thống so sánh vector của câu hỏi với các vector trong cơ sở dữ liệu để tìm ra những nội dung có ý nghĩa tương tự nhất.
+
 Ví dụ: Khi người dùng hỏi "Làm thế nào để xử lý concurrent requests?", hệ thống sẽ tìm các đoạn văn bản liên quan đến các khái niệm như "xử lý đồng thời", "parallel processing", hoặc "async handling", thay vì chỉ tìm các từ khóa chính xác.
 * **Tạo prompt mở rộng**: Kết hợp câu hỏi của người dùng với các thông tin đã tìm được để tạo một prompt hoàn chỉnh, giúp LLM trả lời chính xác hơn.
 
