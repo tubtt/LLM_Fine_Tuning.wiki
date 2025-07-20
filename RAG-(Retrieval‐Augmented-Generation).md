@@ -91,6 +91,8 @@ LLM tạo câu trả lời: Dựa trên prompt mở rộng, LLM sẽ tạo ra m�
 - **Công cụ:** Chroma, FAISS, Pinecone, LangChain, HuggingFace.
 
 ## 4.2. **RAG đa tài liệu (Multi-Document RAG)**
+<img width="1063" alt="image" src="https://github.com/user-attachments/assets/9e0049dd-b5e0-4ebe-83fe-26d528dc9575" />
+
 
 - **Mô tả:** Truy xuất và tổng hợp thông tin từ nhiều tài liệu khác nhau.
 - **Áp dụng:**
@@ -116,7 +118,9 @@ LLM tạo câu trả lời: Dựa trên prompt mở rộng, LLM sẽ tạo ra m�
 - **Công cụ:** CLIP, BLIP, Weaviate, Milvus, LangChain.
 
 ## 4.4. **Conversational RAG**
+<img width="1670" alt="image" src="https://github.com/user-attachments/assets/07db9184-d13a-41b3-b97b-2060433e2ff9" />
 
+- Tutorial: https://www.youtube.com/watch?v=8sSHg1034r0
 - **Mô tả:** Lưu giữ lịch sử hội thoại, truy xuất thông tin dựa trên toàn bộ ngữ cảnh cuộc trò chuyện.
 - **Áp dụng:**
     - Chatbot thông minh, trợ lý cá nhân.
