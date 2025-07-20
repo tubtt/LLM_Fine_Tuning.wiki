@@ -1,3 +1,4 @@
+https://www.youtube.com/watch?v=ea2W8IogX80&t=17s
 # HẠN CHẾ CỦA KỸ THUẬT RAG CƠ BẢN
 RAG là một phương pháp nhằm cải thiện kết quả của các LLM bằng cách tận dụng thêm các nguồn dữ liệu tham khảo bên ngoài. Quy trình này bao gồm ba thành phần chính: hệ thống truy xuất, cơ sở dữ liệu chứa thông tin tham khảo và thành phần tạo sinh - LLM.
 
