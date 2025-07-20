@@ -113,7 +113,7 @@ Hiện nay, LlamaIndex là công cụ lý tưởng để triển khai Advanced R
 
 Demo dưới đây sẽ yêu cầu hệ thống phân tích câu hỏi của người dùng theo thông tin mô tả của từng Node dữ liệu và lựa chọn Node phù hợp để truy vấn. Nếu câu hỏi là về một tỷ phú cụ thể, hệ thống sẽ sử dụng Node thứ nhất chứa danh sách các tỷ phú để truy vấn thông tin. Còn khi câu hỏi là về một vấn đề tổng quát hơn, hệ thống sẽ sử dụng Node thứ hai chứa thông tin thống kê để trả lời.
 
-## Demo sử dụng LlamaIndex để hiện thực hóa kỹ thuật Recursive Retriever:
+Demo sử dụng LlamaIndex để hiện thực hóa kỹ thuật Recursive Retriever:
 
     import camelot
     from typing import List
@@ -127,25 +127,26 @@ Demo dưới đây sẽ yêu cầu hệ thống phân tích câu hỏi của ng�
     from llama_index.core.query_engine import RetrieverQueryEngine
     from llama_index.core import get_response_synthesizer
 
-## API and model configuration
+    # API and model configuration
     api_key = ""
     azure_endpoint = ""
     api_version = ""
 
-## Initialize
-    llm = AzureOpenAI(model="gpt-35-turbo", deployment_name="", api_key=api_key, azure_endpoint=azure_endpoint, api_version=api_version,)
+    # Initialize
+    llm = AzureOpenAI(model="gpt-35-turbo", deployment_name="", api_key=api_key, 
+azure_endpoint=azure_endpoint, api_version=api_version,)
 
     embed_model = AzureOpenAIEmbedding(model="text-embedding-ada-002", deployment_name="", api_key=api_key, azure_endpoint=azure_endpoint, api_version=api_version,)
 
     Settings.llm = llm
     Settings.embed_model = embed_model
 
-## PDF and Table Extraction
+    # PDF and Table Extraction
     file_path = "billionaires_page.pdf"
     reader = PyMuPDFReader()
     docs = reader.load(file_path)
 
-## use camelot to parse tables
+    # use camelot to parse tables
     def get_tables(path: str, pages: List[int]):
         table_dfs = []
         for page in pages:
@@ -161,11 +162,11 @@ Demo dưới đây sẽ yêu cầu hệ thống phân tích câu hỏi của ng�
 
     table_dfs = get_tables(file_path, pages=[3, 29])
 
-## Data Handling
+    # Data Handling
     df_query_engines = [PandasQueryEngine(df, llm=llm) for df in table_dfs]
     doc_nodes = Settings.node_parser.get_nodes_from_documents(docs)
 
-## Nodes and Indexing
+    # Nodes and Indexing
     summaries = [
         "This node provides information about the world's richest billionaires in 2023",
         "This node provides information on the number of billionaires and their combined net worth from 2000 to 2023."
@@ -174,12 +175,12 @@ Demo dưới đây sẽ yêu cầu hệ thống phân tích câu hỏi của ng�
     vector_index = VectorStoreIndex(doc_nodes + df_nodes)
     vector_retriever = vector_index.as_retriever(similarity_top_k=1)
 
-## Retrieval and Querying
-    recursive_retriever = RecursiveRetriever("vector", retriever_dict={"vector": vector_retriever}, query_engine_dict={f"pandas{idx}": engine for idx,     engine in enumerate(df_query_engines)}, verbose=True)
+    # Retrieval and Querying
+    recursive_retriever = RecursiveRetriever("vector", retriever_dict={"vector": vector_retriever}, query_engine_dict={f"pandas{idx}": engine for idx, engine in enumerate(df_query_engines)}, verbose=True)
     response_synthesizer = get_response_synthesizer(response_mode="compact")
     query_engine = RetrieverQueryEngine.from_args(recursive_retriever, response_synthesizer=response_synthesizer)
 
-## Example Queries
+    # Example Queries
     response1 = query_engine.query("What's the net worth of the second richest billionaire in 2023?")
     response2 = query_engine.query("How many billionaires were there in 2009?")
 
