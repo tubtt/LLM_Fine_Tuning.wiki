@@ -46,6 +46,7 @@ Ví dụ minh họa cách RAG hoạt động:
 <img width="1200" alt="image" src="https://github.com/user-attachments/assets/5b706cf9-7d4b-4668-a9a2-0f71169155d0" />
 
 <img width="1200" alt="image" src="https://github.com/user-attachments/assets/c3f8adf2-960f-4c9d-97c2-5c96ed438820" />
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/a717520e-2586-4e0b-9511-000b5e33a87e" />
 
 
 ## 3.1 Indexing (bước chuẩn bị)
