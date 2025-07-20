@@ -1,1 +1,2 @@
-<img width="1200" alt="image" src="https://github.com/user-attachments/assets/da9651d8-2703-4640-85d0-99c909ca4498" />
+* Mô hình trực tiếp: <img width="1200" alt="image" src="https://github.com/user-attachments/assets/da9651d8-2703-4640-85d0-99c909ca4498" />
+* Mô hình sử dụng API: <img width="1024" alt="image" src="https://github.com/user-attachments/assets/5646b8ec-fde4-4e80-9f36-f57a24c3641a" />
