@@ -1,0 +1,1 @@
+* [Các kỹ thuật ưng dụng Knowledge Graph (KG) với LLM và RAG](https://github.com/tubtt/LLM_Fine_Tuning/wiki/%E1%BB%A8ng-d%E1%BB%A5ng-Knowledge-Graph-(KG)-v%E1%BB%9Bi-Large-Language-Models-(LLM)-v%C3%A0-Retrieval%E2%80%90Augmented-Generation-(RAG))
